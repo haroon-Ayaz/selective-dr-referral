@@ -1,4 +1,4 @@
-"""Paper 1 source, pinned to the same revision as the study."""
+"""Pinned E2 baseline, split and reference predictions."""
 
 BASE = "https://raw.githubusercontent.com/Kyojur0/explainable-dr-grading/1784278e47cb16786488a7d45691d263a1044f3c/"
 FILES = {

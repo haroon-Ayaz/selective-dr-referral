@@ -108,7 +108,7 @@ def verify(root, names):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="DR Paper 2 | real commands require a RunPod GPU host"
+        description="Selective DR referral experiments on a RunPod GPU host"
     )
     parser.add_argument(
         "--root", type=Path, default=Path(os.getenv("DR_ROOT", "/workspace/dr2"))

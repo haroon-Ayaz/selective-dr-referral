@@ -8,7 +8,7 @@ from pathlib import Path
 
 
 def export(root):
-    dest = root / "paper2-results.tar.gz"
+    dest = root / "selective-dr-referral-results.tar.gz"
     tmp = dest.with_suffix(".part")
     with tarfile.open(tmp, "w:gz", compresslevel=1) as out:
         for folder in ["results", "runs", "manifests", "weights"]:

@@ -38,7 +38,7 @@ def predict(root, run, model, cfg, cohort, split, batch, workers, device):
         if len(by_id) != len(data) or any(
             by_id[r["id"]]["true_grade"] != r["grade"] for r in data
         ):
-            raise ValueError("Labels do not match Paper 1")
+            raise ValueError("Labels do not match the E2 baseline")
         z = [[float(by_id[r["id"]][f"logit_{i}"]) for i in range(5)] for r in data]
     else:
         z = forward(model, data, cfg["size"], batch, workers, device).numpy()

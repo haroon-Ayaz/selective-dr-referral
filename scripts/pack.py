@@ -12,6 +12,8 @@ def package(base):
         for f in (
             "LICENSE",
             "README.md",
+            "DATA.md",
+            "docs/REPRODUCING.md",
             "requirements.txt",
             ".gitignore",
             "scripts/pod.sh",
@@ -19,7 +21,7 @@ def package(base):
     ]
     for folder in ["dr2", "tests", "scripts"]:
         members.extend(sorted((base / folder).glob("*.py")))
-    archive = base / "dr-paper-2-pod.zip"
+    archive = base / "selective-dr-referral-pod.zip"
     tmp = archive.with_suffix(".zip.part")
     with zipfile.ZipFile(tmp, "w", compression=zipfile.ZIP_DEFLATED) as z:
         for path in members:
@@ -30,7 +32,7 @@ def package(base):
                 rb"\bhf_[a-zA-Z0-9]{20,}|-----BEGIN [A-Z ]*PRIVATE KEY-----", body
             ):
                 raise ValueError("Potential secret in " + path.name)
-            item = zipfile.ZipInfo("dr-paper-2/" + str(path.relative_to(base)))
+            item = zipfile.ZipInfo("selective-dr-referral/" + str(path.relative_to(base)))
             z.writestr(item, body, compress_type=zipfile.ZIP_DEFLATED)
     tmp.replace(archive)
     print(

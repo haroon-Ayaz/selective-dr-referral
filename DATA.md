@@ -1,27 +1,27 @@
 # Data and model provenance
 
-This records the sources actually used in the run, which are not always the official distributors. **No images or lesion masks are redistributed here.** The predictions, manifests, per-image attribution files and Paper 1 CSVs do contain image IDs, grades and other values derived from these datasets.
+The table identifies the exact sources used in the study, including third-party mirrors. **No images or lesion masks are redistributed here.** The predictions, manifests, per-image attribution files and E2 reference CSVs do contain image IDs, grades and other values derived from these datasets.
 
 ## Cohorts
 
 | Cohort | Role | Images | Source used | Status |
 | --- | --- | --- | --- | --- |
 | MMRDR (CFP) | Training, calibration, internal test | 7,625 train, 1,268 calibration, 2,225 test | [Figshare article 29423747](https://figshare.com/articles/dataset/MMRDR/29423747), nine split parts checked against Figshare MD5 values | Public archive |
-| Messidor-2 | External grading | 1,744 | Images: Kaggle `mariaherrerot/messidor2preprocess` (preprocessed). Grades: Kaggle `google-brain/messidor2-dr-grades` (Google Brain) | **Exploratory**, mirror |
-| APTOS 2019 | External grading | 3,662 | Hugging Face `MahsaTorki/APTOS-2019_dataset`, file `APTOS 2019.zip` | **Exploratory**, mirror |
-| IDRiD, grading | External grading | 516 | Hugging Face `MahsaTorki/IDRiD_Dataset`, `B.Disease_Grading.zip` | Mirror, checksum-matched |
+| Messidor-2 | External grading | 1,744 | Images: Kaggle [mariaherrerot/messidor2preprocess](https://www.kaggle.com/datasets/mariaherrerot/messidor2preprocess) (preprocessed). Grades: Kaggle [google-brain/messidor2-dr-grades](https://www.kaggle.com/datasets/google-brain/messidor2-dr-grades) (Google Brain) | **Exploratory**, mirror |
+| APTOS 2019 | External grading | 3,662 | Hugging Face [MahsaTorki/APTOS-2019_dataset](https://huggingface.co/datasets/MahsaTorki/APTOS-2019_dataset), file `APTOS 2019.zip` | **Exploratory**, mirror |
+| IDRiD, grading | External grading | 516 | Hugging Face [MahsaTorki/IDRiD_Dataset](https://huggingface.co/datasets/MahsaTorki/IDRiD_Dataset), `B.Disease_Grading.zip` | Mirror, checksum-matched |
 | IDRiD, segmentation | Attribution | 81 | Same mirror, `A.Segmentation.zip` | Mirror, checksum-matched |
-| DDR, lesion segmentation | Attribution | 757 | GitHub `ress4859/DDR_dataset_lesion_segmentation_detection`, commit `627f219d7a6629dbff53e880935257fc7eb3dd20` | Third-party copy |
+| DDR, lesion segmentation | Attribution | 757 | GitHub [ress4859/DDR_dataset_lesion_segmentation_detection](https://github.com/ress4859/DDR_dataset_lesion_segmentation_detection), commit `627f219d7a6629dbff53e880935257fc7eb3dd20` | Third-party copy |
 
 ### Notes
 
-- **MMRDR.** The split follows Paper 1 ([Kyojur0/explainable-dr-grading](https://github.com/Kyojur0/explainable-dr-grading/tree/1784278e47cb16786488a7d45691d263a1044f3c), pinned commit). 50 linked cases are flagged and also reported separately.
-- **Messidor-2.** The images did not come from [ADCIS](https://www.adcis.net/en/third-party/messidor2/), the distributor named in `README.md`. Ungradable entries are excluded.
+- **MMRDR.** The split follows the E2 baseline ([Kyojur0/explainable-dr-grading](https://github.com/Kyojur0/explainable-dr-grading/tree/1784278e47cb16786488a7d45691d263a1044f3c), pinned commit). 50 linked cases are flagged and also reported separately.
+- **Messidor-2.** The images did not come from [ADCIS](https://www.adcis.net/en/third-party/messidor2/), the original distributor. Ungradable entries are excluded.
 - **APTOS 2019.** The [Kaggle competition](https://www.kaggle.com/competitions/aptos2019-blindness-detection/data) required authentication and was not used. The three labelled folds of the mirror were combined.
-- **IDRiD.** Zenodo returned 403. Both archives matched the checksums of Zenodo record 17219542. `README.md` names [IEEE DataPort](https://doi.org/10.21227/H25W98) as the authorised download. Grading and segmentation IDs are never assumed to refer to the same eyes.
+- **IDRiD.** Both mirrored archives matched the checksums of [Zenodo record 17219542](https://zenodo.org/records/17219542). The original dataset is available through [IEEE DataPort](https://doi.org/10.21227/H25W98). Grading and segmentation IDs are never assumed to refer to the same eyes.
 - **DDR.** The [dataset authors' repository](https://github.com/nkicsl/DDR-dataset) was not the source. No comparison of the copy used with the official release is recorded.
 
-Exact-duplicate checks on processed images found no overlap between MMRDR, IDRiD, APTOS and Messidor-2 (`artifacts/results/overlaps.json`). DDR was not part of that check. It does not rule out near duplicates, shared patients or overlap with backbone pretraining data.
+Exact-duplicate checks on processed images found no overlap between MMRDR, IDRiD, APTOS and Messidor-2 ([overlap report](artifacts/results/overlaps.json)). DDR was not part of that check. It does not rule out near duplicates, shared patients or overlap with backbone pretraining data.
 
 ## Archive SHA-256 values
 
@@ -45,23 +45,12 @@ The IDRiD archives were also checked by MD5 before use: `bdf5cd10b8b14d62e1178dd
 | `effnet` | Hugging Face [timm/efficientnet_b0.ra_in1k](https://huggingface.co/timm/efficientnet_b0.ra_in1k) | `model.safetensors` | `1b5383e5f79cc0f7fc067e372f8f26a5fa73f26a` |
 | `e2` | GitHub [Kyojur0/explainable-dr-grading](https://github.com/Kyojur0/explainable-dr-grading/tree/1784278e47cb16786488a7d45691d263a1044f3c) | `models/e2_effb0_512_ce/best.pt` | `1784278e47cb16786488a7d45691d263a1044f3c` |
 
-File hashes are in `artifacts/backbones/` and `dr2/paper1.py`. None of these files is included here.
+File hashes are in `artifacts/backbones/` and `dr2/paper1.py`. The checkpoint files are excluded.
 
-## Licences: verify before making the repository public
+## Reuse and redistribution
 
-The `LICENSE` file (MIT) covers this project's code. It does not grant rights over datasets, pretrained models or material derived from them. No terms are asserted below. Check each official page, including any terms on redistributing derived data and weights, and whether the mirror used was allowed to distribute the data.
+The [MIT licence](LICENSE) applies to project code. Datasets, annotations, pretrained models and derived material have separate terms. The links above identify the sources used for this study. A checksum match establishes file identity only.
 
-| Item | What this repository holds that derives from it | To do |
-| --- | --- | --- |
-| MMRDR | Image IDs, grades, manifests, predictions, trained heads and deltas | Check the official licence on the Figshare article page |
-| Messidor-2 (ADCIS) | Image IDs, grades, manifest, predictions | Check the official ADCIS terms page |
-| Google Brain Messidor-2 grades | Grades in the manifest and predictions | Check the licence on the Kaggle dataset page |
-| Kaggle preprocessed Messidor-2 mirror | Results computed on its images | Check its dataset page and whether redistribution was permitted |
-| APTOS 2019 | Image IDs, grades, manifest, predictions | Check the Kaggle competition rules, including publication use |
-| APTOS Hugging Face mirror | Results computed on its images | Check its dataset page and whether redistribution was permitted |
-| IDRiD | Image IDs, grades, mask-derived measurements | Check the official terms on IEEE DataPort and Zenodo record 17219542 |
-| DDR | Image IDs, mask-derived measurements | Check the terms of the official DDR repository and of the copy used |
-| Paper 1 files (`artifacts/paper1/`) | Split and prediction CSVs, linked-image list | `dr2/crop.py` cites that repository as MIT, by this project's author. Confirm it, and check that the MMRDR terms allow sharing these derived files |
-| RETFound | `retfound-probe-42` head; **`retfound-last-42/delta.pt` holds modified backbone parameters** | Check the official licence on the model page and code repository before publishing the weights |
-| DINOv2 | `dino-probe-42` head; `dino-last-42/delta.pt` holds modified backbone parameters | Check the official licence on the model page |
-| timm EfficientNet-B0 (ImageNet) | `effnet-probe-42` head; `effnet-last-42/delta.pt` holds modified backbone parameters | Check the model page, and the ImageNet terms |
+- **Image-level records** include identifiers, grades, split membership, model predictions and measurements derived from lesion masks. The [E2 reference files](artifacts/paper1/) include the split and original predictions.
+- **Trained parameters** include linear heads and compact updates. Each `delta.pt` contains the changed parameter tensors, including modified backbone weights. The [weight guide](artifacts/README.md#reloading-a-model) describes their dependencies.
+- **Permissions** for redistribution of third-party material and derivatives have not been independently established for every source. Review the applicable original and mirror terms before reusing or redistributing these files.
