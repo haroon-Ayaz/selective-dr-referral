@@ -1,0 +1,39 @@
+
+7-Zip [64] 16.02 : Copyright (c) 1999-2016 Igor Pavlov : 2016-05-21
+p7zip Version 16.02 (locale=C,Utf16=off,HugeFiles=on,64 bits,128 CPUs AMD EPYC 9354 32-Core Processor                 (A10F11),ASM,AES-NI)
+
+Scanning the drive for archives:
+1 file, 2097152000 bytes (2000 MiB)
+
+Extracting archive: /workspace/dr2/archives/mmrdr/MMRDR.zip.001
+--
+Path = /workspace/dr2/archives/mmrdr/MMRDR.zip.001
+Type = Split
+Physical Size = 2097152000
+Volumes = 9
+Total Physical Size = 18610317731
+----
+Path = MMRDR.zip
+Size = 18610317731
+--
+Path = MMRDR.zip
+Type = zip
+Physical Size = 18610317731
+64-bit = +
+
+Everything is Ok
+
+Folders: 1
+Files: 11119
+Size:       7632191054
+Compressed: 18610317731
+20:19:17 mmrdr {'n': 11118, 'grades': Counter({0: 6579, 2: 1959, 1: 1302, 4: 675, 3: 603}), 'splits': Counter({'train': 7625, 'test': 2225, 'val': 1268}), 'distinct_groups': 11018, 'duplicates': 100}
+20:19:28 Forward pass OK retfound
+20:19:31 Forward benchmark [{'batch': 16, 'images_per_second': 908.0, 'peak_gib': 1.24}, {'batch': 32, 'images_per_second': 898.8, 'peak_gib': 1.35}, {'batch': 64, 'images_per_second': 922.4, 'peak_gib': 1.56}, {'batch': 128, 'images_per_second': 860.7, 'peak_gib': 1.98}, {'batch': 256, 'images_per_second': 842.5, 'peak_gib': 2.82}] selected 16
+20:19:32 Forward pass OK e2
+20:19:34 Forward benchmark [{'batch': 16, 'images_per_second': 1935.0, 'peak_gib': 0.54}, {'batch': 32, 'images_per_second': 1636.4, 'peak_gib': 1.05}, {'batch': 64, 'images_per_second': 1408.3, 'peak_gib': 2.09}, {'batch': 128, 'images_per_second': 1244.5, 'peak_gib': 4.15}, {'batch': 256, 'images_per_second': 1146.8, 'peak_gib': 8.27}] selected 16
+20:19:35 Forward pass OK dino
+20:19:36 Forward benchmark [{'batch': 16, 'images_per_second': 2197.7, 'peak_gib': 0.43}, {'batch': 32, 'images_per_second': 2012.7, 'peak_gib': 0.53}, {'batch': 64, 'images_per_second': 1954.3, 'peak_gib': 0.74}, {'batch': 128, 'images_per_second': 1743.1, 'peak_gib': 1.15}, {'batch': 256, 'images_per_second': 1732.7, 'peak_gib': 1.98}] selected 16
+20:19:37 Forward pass OK effnet
+20:19:37 Forward benchmark [{'batch': 16, 'images_per_second': 3169.2, 'peak_gib': 0.12}, {'batch': 32, 'images_per_second': 6358.0, 'peak_gib': 0.22}, {'batch': 64, 'images_per_second': 11175.4, 'peak_gib': 0.42}, {'batch': 128, 'images_per_second': 9035.6, 'peak_gib': 0.81}, {'batch': 256, 'images_per_second': 7825.1, 'peak_gib': 1.6}] selected 64
+20:19:37 Preflight complete. No training performed.

@@ -1,0 +1,4 @@
+retfound-last-42 {'parent': 'retfound-probe-42', 'n_changed': 16, 'state_digest': 'c17ce5b6c8fae66247c93e4a2d3232ef303b36dbbc23afb8c9fd72b4bdfeb9c4', 'model': 'f7e6f569caa94bd8c27e457a7821310eca64b630028fe24bfd7deb825f55c238', 'delta': '3ba46399155b0da08ab7445bacfa13842ddda0dcd8bd8c21824318a998856995', 'verified': True}
+dino-last-42 {'parent': 'dino-probe-42', 'n_changed': 18, 'state_digest': 'f291c0c4061d8ab076ea94fcc8b71ae68925b7deef7fee9dec4785fdd5e4d63c', 'model': '8e77c596e924b52a3b6839b7d899f7e84643cc2786a1fd4c226df248e9892a44', 'delta': '0bc8188565dfaeafbf5b968a6b148358d4a2b343d582c806ceca5a0e34b087f5', 'verified': True}
+effnet-last-42 {'parent': 'effnet-probe-42', 'n_changed': 24, 'state_digest': '710a8b6c80027d45fae34f35d130f65ec7729bb6d32ec4141a2995339c9f22c8', 'model': '5cb4cc4f4f42bd8c7b073104ae8bb21547f85b087d4fbc1341d98fd3fc5abe4e', 'delta': '94be4c246a2f1f2d8fa413ece6537ab02076e8e1fc73f312b5bfd4b0ec48c21c', 'verified': True}
+DELTAS_DONE

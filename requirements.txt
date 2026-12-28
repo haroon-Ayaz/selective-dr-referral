@@ -1,0 +1,7 @@
+# Use the matching CUDA torch + torchvision supplied by the pod image.
+timm==1.0.24
+numpy==2.2.6
+Pillow==11.3.0
+huggingface-hub==0.36.0
+requests>=2.32.4,<3
+safetensors>=0.5.3

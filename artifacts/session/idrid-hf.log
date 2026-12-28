@@ -1,0 +1,21 @@
+A.zip: OK
+B.zip: OK
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/dr-paper-2/dr2/__main__.py", line 203, in <module>
+    main()
+  File "/workspace/dr-paper-2/dr2/__main__.py", line 156, in main
+    prepare(root, a.name, a.workers)
+  File "/workspace/dr-paper-2/dr2/data.py", line 237, in prepare
+    data = external(raw, name)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/dr-paper-2/dr2/data.py", line 120, in external
+    images = index(paths)
+             ^^^^^^^^^^^^
+  File "/workspace/dr-paper-2/dr2/data.py", line 50, in index
+    return unique((p.stem.lower(), p) for p in paths if p.suffix.lower() in SUFFIX)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/dr-paper-2/dr2/data.py", line 38, in unique
+    raise ValueError(f"Duplicate key {k}")
+ValueError: Duplicate key idrid_001

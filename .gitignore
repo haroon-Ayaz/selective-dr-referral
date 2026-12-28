@@ -1,0 +1,27 @@
+.*
+!.gitignore
+!.gitattributes
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.zip
+*.tgz
+data/
+/runs/
+work/
+
+/results/
+*.tar.gz
+
+# Private working files
+HANDOFF.md
+.collect.sh
+.pod_host
+.DS_Store
+
+# Published trained parameters
+!artifacts/weights/**/*.pt
+
+# Internal audit (private)
+docs/AUDIT.md

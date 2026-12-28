@@ -1,0 +1,119 @@
+{
+  "history": [
+    {
+      "stage": "probe",
+      "epoch": 1,
+      "loss": 1.0508456230163574
+    },
+    {
+      "stage": "probe",
+      "epoch": 2,
+      "loss": 0.7872390747070312
+    },
+    {
+      "stage": "probe",
+      "epoch": 3,
+      "loss": 0.7152928113937378
+    },
+    {
+      "stage": "probe",
+      "epoch": 4,
+      "loss": 0.6771606802940369
+    },
+    {
+      "stage": "probe",
+      "epoch": 5,
+      "loss": 0.643668532371521
+    },
+    {
+      "stage": "probe",
+      "epoch": 6,
+      "loss": 0.6223717927932739
+    },
+    {
+      "stage": "probe",
+      "epoch": 7,
+      "loss": 0.5984110236167908
+    },
+    {
+      "stage": "probe",
+      "epoch": 8,
+      "loss": 0.582382082939148
+    },
+    {
+      "stage": "probe",
+      "epoch": 9,
+      "loss": 0.5679494738578796
+    },
+    {
+      "stage": "probe",
+      "epoch": 10,
+      "loss": 0.5570406913757324
+    },
+    {
+      "stage": "probe",
+      "epoch": 11,
+      "loss": 0.5474953055381775
+    },
+    {
+      "stage": "probe",
+      "epoch": 12,
+      "loss": 0.5377969145774841
+    },
+    {
+      "stage": "probe",
+      "epoch": 13,
+      "loss": 0.5283864736557007
+    },
+    {
+      "stage": "probe",
+      "epoch": 14,
+      "loss": 0.5237143635749817
+    },
+    {
+      "stage": "probe",
+      "epoch": 15,
+      "loss": 0.5177614092826843
+    },
+    {
+      "stage": "probe",
+      "epoch": 16,
+      "loss": 0.5135811567306519
+    },
+    {
+      "stage": "probe",
+      "epoch": 17,
+      "loss": 0.509761393070221
+    },
+    {
+      "stage": "probe",
+      "epoch": 18,
+      "loss": 0.5074399709701538
+    },
+    {
+      "stage": "probe",
+      "epoch": 19,
+      "loss": 0.5058684945106506
+    },
+    {
+      "stage": "probe",
+      "epoch": 20,
+      "loss": 0.5050120949745178
+    },
+    {
+      "stage": "last",
+      "epoch": 1,
+      "loss": 0.6734912991523743
+    },
+    {
+      "stage": "last",
+      "epoch": 2,
+      "loss": 0.6217987537384033
+    },
+    {
+      "stage": "last",
+      "epoch": 3,
+      "loss": 0.6078063249588013
+    }
+  ]
+}

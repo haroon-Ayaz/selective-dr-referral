@@ -1,0 +1,118 @@
+21:25:50 Training images cached on GPU 1.07 GiB
+21:25:51 train 1 6 239 estimated epoch seconds 21
+21:25:51 train 1 26 239 estimated epoch seconds 6
+21:25:52 train 1 100 239 estimated epoch seconds 3
+21:25:52 train 1 200 239 estimated epoch seconds 2
+21:25:53 {'stage': 'last', 'epoch': 1, 'loss': 0.6734912991523743}
+21:25:53 train 2 6 239 estimated epoch seconds 2
+21:25:53 train 2 26 239 estimated epoch seconds 2
+21:25:53 train 2 100 239 estimated epoch seconds 2
+21:25:54 train 2 200 239 estimated epoch seconds 2
+21:25:55 {'stage': 'last', 'epoch': 2, 'loss': 0.6217987537384033}
+21:25:55 train 3 6 239 estimated epoch seconds 2
+21:25:55 train 3 26 239 estimated epoch seconds 2
+21:25:55 train 3 100 239 estimated epoch seconds 2
+21:25:56 train 3 200 239 estimated epoch seconds 2
+21:25:56 {'stage': 'last', 'epoch': 3, 'loss': 0.6078063249588013}
+21:25:56 Ready /workspace/dr2/runs/effnet-last-42
+effnet-last-42 {'parent': 'effnet-probe-42', 'n_changed': 15, 'state_digest': '8748bc5f6495e4b32c05e8472d35f5ef9ea8b2292c0f24cf7c4c94d8e43f42bc', 'model': '98d89c5299fef867a27c2517d6ef819d5a6a1e3c6129565b508ba7bb8332e6ca', 'delta': '311a1d8e2b43d88a775809c6201bd7adb49aebd7ca43a334bce71221da4cdaac', 'verified': True}
+21:26:04 forward 3 batches 301.8 images/s
+21:26:04 forward 11 batches 835.6 images/s
+21:26:05 forward 3 batches 482.7 images/s
+21:26:05 forward 11 batches 814.0 images/s
+21:26:06 effnet-last-42 mmrdr [('raw', 194, 643), ('temperature', 194, 643), ('R1', 102, 405), ('R2', None, None), ('empirical_negative', 18, 467), ('CRC_all_ref', 32, 481), ('LTT_retained', 7, 456)]
+21:26:07 forward 3 batches 468.3 images/s
+21:26:07 effnet-last-42 idrid [('raw', 51, 323), ('temperature', 51, 323), ('R1', 32, 235), ('R2', None, None), ('empirical_negative', 11, 283), ('CRC_all_ref', 15, 287), ('LTT_retained', 3, 275)]
+21:26:08 forward 3 batches 482.3 images/s
+21:26:08 forward 11 batches 784.3 images/s
+21:26:09 effnet-last-42 messidor [('raw', 286, 457), ('temperature', 286, 457), ('R1', 176, 276), ('R2', None, None), ('empirical_negative', 27, 198), ('CRC_all_ref', 54, 225), ('LTT_retained', 8, 179)]
+21:26:10 forward 3 batches 494.3 images/s
+21:26:10 forward 11 batches 826.1 images/s
+21:26:12 forward 50 batches 1171.7 images/s
+21:26:12 effnet-last-42 aptos [('raw', 65, 1487), ('temperature', 65, 1487), ('R1', 26, 1129), ('R2', None, None), ('empirical_negative', 4, 1426), ('CRC_all_ref', 7, 1429), ('LTT_retained', 3, 1425)]
+21:26:22 XAI effnet-last-42 idrid_masks 1
+21:26:23 XAI effnet-last-42 idrid_masks 11
+21:26:25 XAI effnet-last-42 idrid_masks 21
+21:26:26 XAI effnet-last-42 idrid_masks 31
+21:26:28 XAI effnet-last-42 idrid_masks 41
+21:26:30 XAI effnet-last-42 idrid_masks 51
+21:26:31 XAI effnet-last-42 idrid_masks 61
+21:26:33 XAI effnet-last-42 idrid_masks 71
+21:26:34 XAI effnet-last-42 idrid_masks 81
+21:26:39 XAI effnet-last-42 ddr 1
+21:26:40 XAI effnet-last-42 ddr 11
+21:26:42 XAI effnet-last-42 ddr 21
+21:26:43 XAI effnet-last-42 ddr 31
+21:26:44 XAI effnet-last-42 ddr 41
+21:26:45 XAI effnet-last-42 ddr 51
+21:26:46 XAI effnet-last-42 ddr 61
+21:26:47 XAI effnet-last-42 ddr 71
+21:26:48 XAI effnet-last-42 ddr 81
+21:26:49 XAI effnet-last-42 ddr 91
+21:26:50 XAI effnet-last-42 ddr 101
+21:26:51 XAI effnet-last-42 ddr 111
+21:26:52 XAI effnet-last-42 ddr 121
+21:26:53 XAI effnet-last-42 ddr 131
+21:26:54 XAI effnet-last-42 ddr 141
+21:26:56 XAI effnet-last-42 ddr 151
+21:26:57 XAI effnet-last-42 ddr 161
+21:26:58 XAI effnet-last-42 ddr 171
+21:26:59 XAI effnet-last-42 ddr 181
+21:27:00 XAI effnet-last-42 ddr 191
+21:27:01 XAI effnet-last-42 ddr 201
+21:27:02 XAI effnet-last-42 ddr 211
+21:27:03 XAI effnet-last-42 ddr 221
+21:27:04 XAI effnet-last-42 ddr 231
+21:27:06 XAI effnet-last-42 ddr 241
+21:27:07 XAI effnet-last-42 ddr 251
+21:27:08 XAI effnet-last-42 ddr 261
+21:27:09 XAI effnet-last-42 ddr 271
+21:27:10 XAI effnet-last-42 ddr 281
+21:27:11 XAI effnet-last-42 ddr 291
+21:27:12 XAI effnet-last-42 ddr 301
+21:27:13 XAI effnet-last-42 ddr 311
+21:27:15 XAI effnet-last-42 ddr 321
+21:27:16 XAI effnet-last-42 ddr 331
+21:27:17 XAI effnet-last-42 ddr 341
+21:27:18 XAI effnet-last-42 ddr 351
+21:27:20 XAI effnet-last-42 ddr 361
+21:27:21 XAI effnet-last-42 ddr 371
+21:27:22 XAI effnet-last-42 ddr 381
+21:27:23 XAI effnet-last-42 ddr 391
+21:27:25 XAI effnet-last-42 ddr 401
+21:27:26 XAI effnet-last-42 ddr 411
+21:27:27 XAI effnet-last-42 ddr 421
+21:27:28 XAI effnet-last-42 ddr 431
+21:27:29 XAI effnet-last-42 ddr 441
+21:27:30 XAI effnet-last-42 ddr 451
+21:27:32 XAI effnet-last-42 ddr 461
+21:27:33 XAI effnet-last-42 ddr 471
+21:27:34 XAI effnet-last-42 ddr 481
+21:27:35 XAI effnet-last-42 ddr 491
+21:27:36 XAI effnet-last-42 ddr 501
+21:27:37 XAI effnet-last-42 ddr 511
+21:27:38 XAI effnet-last-42 ddr 521
+21:27:40 XAI effnet-last-42 ddr 531
+21:27:41 XAI effnet-last-42 ddr 541
+21:27:42 XAI effnet-last-42 ddr 551
+21:27:43 XAI effnet-last-42 ddr 561
+21:27:44 XAI effnet-last-42 ddr 571
+21:27:45 XAI effnet-last-42 ddr 581
+21:27:46 XAI effnet-last-42 ddr 591
+21:27:48 XAI effnet-last-42 ddr 601
+21:27:49 XAI effnet-last-42 ddr 611
+21:27:50 XAI effnet-last-42 ddr 621
+21:27:51 XAI effnet-last-42 ddr 631
+21:27:52 XAI effnet-last-42 ddr 641
+21:27:53 XAI effnet-last-42 ddr 651
+21:27:54 XAI effnet-last-42 ddr 661
+21:27:56 XAI effnet-last-42 ddr 671
+21:27:57 XAI effnet-last-42 ddr 681
+21:27:58 XAI effnet-last-42 ddr 691
+21:27:59 XAI effnet-last-42 ddr 701
+21:28:00 XAI effnet-last-42 ddr 711
+21:28:01 XAI effnet-last-42 ddr 721
+21:28:02 XAI effnet-last-42 ddr 731
+21:28:04 XAI effnet-last-42 ddr 741
+21:28:05 XAI effnet-last-42 ddr 751
+BNFIX_DONE

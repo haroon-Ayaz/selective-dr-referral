@@ -1,0 +1,7 @@
+{
+  "path": "/workspace/dr2/hf/models--timm--efficientnet_b0.ra_in1k/blobs/d569899762ea9b1384ee07f4af64805cf8caa1c55f9253ebb1080dc40e87a2cd",
+  "repo": "timm/efficientnet_b0.ra_in1k",
+  "filename": "model.safetensors",
+  "revision": "1b5383e5f79cc0f7fc067e372f8f26a5fa73f26a",
+  "sha256": "d569899762ea9b1384ee07f4af64805cf8caa1c55f9253ebb1080dc40e87a2cd"
+}

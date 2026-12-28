@@ -1,0 +1,8 @@
+{
+  "parent": "retfound-probe-42",
+  "n_changed": 16,
+  "state_digest": "c17ce5b6c8fae66247c93e4a2d3232ef303b36dbbc23afb8c9fd72b4bdfeb9c4",
+  "model": "f7e6f569caa94bd8c27e457a7821310eca64b630028fe24bfd7deb825f55c238",
+  "delta": "3ba46399155b0da08ab7445bacfa13842ddda0dcd8bd8c21824318a998856995",
+  "verified": true
+}

@@ -1,0 +1,7 @@
+{
+  "path": "/workspace/dr2/hf/models--timm--vit_base_patch14_dinov2.lvd142m/blobs/55cbb5d887b336d430e649c277b85a1429e724871f9d02ac16203235886d8c7b",
+  "repo": "timm/vit_base_patch14_dinov2.lvd142m",
+  "filename": "model.safetensors",
+  "revision": "4685c99dabffe5affac90bd99dbffd25801ae58d",
+  "sha256": "55cbb5d887b336d430e649c277b85a1429e724871f9d02ac16203235886d8c7b"
+}

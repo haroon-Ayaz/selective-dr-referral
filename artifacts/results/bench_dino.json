@@ -1,0 +1,30 @@
+{
+  "batch": 16,
+  "timings": [
+    {
+      "batch": 16,
+      "images_per_second": 2197.7,
+      "peak_gib": 0.43
+    },
+    {
+      "batch": 32,
+      "images_per_second": 2012.7,
+      "peak_gib": 0.53
+    },
+    {
+      "batch": 64,
+      "images_per_second": 1954.3,
+      "peak_gib": 0.74
+    },
+    {
+      "batch": 128,
+      "images_per_second": 1743.1,
+      "peak_gib": 1.15
+    },
+    {
+      "batch": 256,
+      "images_per_second": 1732.7,
+      "peak_gib": 1.98
+    }
+  ]
+}

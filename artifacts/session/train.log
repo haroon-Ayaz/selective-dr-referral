@@ -1,0 +1,52 @@
+20:19:54 forward 3 batches 133.7 images/s
+20:19:54 forward 11 batches 216.0 images/s
+20:19:57 forward 50 batches 252.6 images/s
+20:20:00 forward 100 batches 262.4 images/s
+20:20:03 forward 150 batches 264.6 images/s
+20:20:06 forward 200 batches 266.1 images/s
+20:20:09 forward 250 batches 266.7 images/s
+20:20:12 forward 300 batches 267.4 images/s
+20:20:15 forward 350 batches 267.8 images/s
+20:20:18 forward 400 batches 267.5 images/s
+20:20:21 forward 450 batches 266.5 images/s
+20:20:23 Ready /workspace/dr2/runs/retfound-probe-42
+20:20:35 forward 3 batches 134.3 images/s
+20:20:35 forward 11 batches 207.6 images/s
+20:20:38 forward 50 batches 245.3 images/s
+20:20:40 forward 3 batches 139.6 images/s
+20:20:40 forward 11 batches 214.7 images/s
+20:20:43 forward 50 batches 255.3 images/s
+20:20:46 forward 100 batches 260.4 images/s
+20:20:48 retfound-probe-42 mmrdr [('raw', 149, 643), ('temperature', 149, 643), ('R1', 84, 433), ('R2', None, None), ('empirical_negative', 24, 518), ('CRC_all_ref', 29, 523), ('LTT_retained', 6, 500)]
+20:20:52 Ready /workspace/dr2/runs/e2-probe-42
+20:20:56 e2-probe-42 mmrdr [('raw', 133, 643), ('temperature', 133, 643), ('R1', 54, 383), ('R2', 16, 203), ('empirical_negative', 44, 554), ('CRC_all_ref', 50, 560), ('LTT_retained', 16, 526)]
+20:21:02 forward 3 batches 115.1 images/s
+20:21:03 forward 11 batches 199.6 images/s
+20:21:05 forward 50 batches 245.8 images/s
+20:21:08 forward 100 batches 256.8 images/s
+20:21:11 forward 150 batches 259.7 images/s
+20:21:14 forward 200 batches 258.5 images/s
+20:21:17 forward 250 batches 259.7 images/s
+20:21:20 forward 300 batches 261.2 images/s
+20:21:23 forward 350 batches 261.1 images/s
+20:21:26 forward 400 batches 261.5 images/s
+20:21:29 forward 450 batches 262.0 images/s
+20:21:31 Ready /workspace/dr2/runs/dino-probe-42
+20:21:37 forward 3 batches 118.9 images/s
+20:21:38 forward 11 batches 195.2 images/s
+20:21:40 forward 50 batches 244.2 images/s
+20:21:42 forward 3 batches 157.1 images/s
+20:21:42 forward 11 batches 225.5 images/s
+20:21:45 forward 50 batches 258.6 images/s
+20:21:48 forward 100 batches 264.6 images/s
+20:21:50 dino-probe-42 mmrdr [('raw', 146, 643), ('temperature', 146, 643), ('R1', 76, 419), ('R2', None, None), ('empirical_negative', 17, 514), ('CRC_all_ref', 19, 516), ('LTT_retained', 1, 498)]
+20:21:55 forward 3 batches 177.1 images/s
+20:21:57 forward 11 batches 218.3 images/s
+20:22:07 forward 50 batches 249.4 images/s
+20:22:18 forward 100 batches 260.4 images/s
+20:22:24 Ready /workspace/dr2/runs/effnet-probe-42
+20:22:30 forward 3 batches 186.0 images/s
+20:22:32 forward 11 batches 239.6 images/s
+20:22:35 forward 3 batches 181.4 images/s
+20:22:37 forward 11 batches 236.4 images/s
+20:22:42 effnet-probe-42 mmrdr [('raw', 163, 643), ('temperature', 163, 643), ('R1', 87, 419), ('R2', None, None), ('empirical_negative', 27, 507), ('CRC_all_ref', 35, 515), ('LTT_retained', 8, 488)]

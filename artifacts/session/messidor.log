@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/dr-paper-2/dr2/__main__.py", line 203, in <module>
+    main()
+  File "/workspace/dr-paper-2/dr2/__main__.py", line 156, in main
+    prepare(root, a.name, a.workers)
+  File "/workspace/dr-paper-2/dr2/data.py", line 246, in prepare
+    data = external(raw, name)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/dr-paper-2/dr2/data.py", line 133, in external
+    key = Path(r[cols[0]]).stem.lower()
+               ~^^^^^^^^^
+KeyError: 'imageid'

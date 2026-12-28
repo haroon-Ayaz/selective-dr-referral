@@ -1,0 +1,104 @@
+{
+  "history": [
+    {
+      "stage": "probe",
+      "epoch": 1,
+      "loss": 1.1491515636444092
+    },
+    {
+      "stage": "probe",
+      "epoch": 2,
+      "loss": 0.8532484769821167
+    },
+    {
+      "stage": "probe",
+      "epoch": 3,
+      "loss": 0.7789605259895325
+    },
+    {
+      "stage": "probe",
+      "epoch": 4,
+      "loss": 0.739274799823761
+    },
+    {
+      "stage": "probe",
+      "epoch": 5,
+      "loss": 0.7104461193084717
+    },
+    {
+      "stage": "probe",
+      "epoch": 6,
+      "loss": 0.6879953742027283
+    },
+    {
+      "stage": "probe",
+      "epoch": 7,
+      "loss": 0.6744662523269653
+    },
+    {
+      "stage": "probe",
+      "epoch": 8,
+      "loss": 0.6599806547164917
+    },
+    {
+      "stage": "probe",
+      "epoch": 9,
+      "loss": 0.6397313475608826
+    },
+    {
+      "stage": "probe",
+      "epoch": 10,
+      "loss": 0.635994553565979
+    },
+    {
+      "stage": "probe",
+      "epoch": 11,
+      "loss": 0.6236356496810913
+    },
+    {
+      "stage": "probe",
+      "epoch": 12,
+      "loss": 0.6147610545158386
+    },
+    {
+      "stage": "probe",
+      "epoch": 13,
+      "loss": 0.607978880405426
+    },
+    {
+      "stage": "probe",
+      "epoch": 14,
+      "loss": 0.6033982038497925
+    },
+    {
+      "stage": "probe",
+      "epoch": 15,
+      "loss": 0.5970332026481628
+    },
+    {
+      "stage": "probe",
+      "epoch": 16,
+      "loss": 0.5940204858779907
+    },
+    {
+      "stage": "probe",
+      "epoch": 17,
+      "loss": 0.5905963778495789
+    },
+    {
+      "stage": "probe",
+      "epoch": 18,
+      "loss": 0.5883961915969849
+    },
+    {
+      "stage": "probe",
+      "epoch": 19,
+      "loss": 0.5870047807693481
+    },
+    {
+      "stage": "probe",
+      "epoch": 20,
+      "loss": 0.5861358642578125
+    }
+  ]
+}

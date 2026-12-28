@@ -1,0 +1,8 @@
+{
+  "parent": "effnet-probe-42",
+  "n_changed": 15,
+  "state_digest": "8748bc5f6495e4b32c05e8472d35f5ef9ea8b2292c0f24cf7c4c94d8e43f42bc",
+  "model": "98d89c5299fef867a27c2517d6ef819d5a6a1e3c6129565b508ba7bb8332e6ca",
+  "delta": "311a1d8e2b43d88a775809c6201bd7adb49aebd7ca43a334bce71221da4cdaac",
+  "verified": true
+}

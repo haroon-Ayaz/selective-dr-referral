@@ -1,0 +1,8 @@
+{
+  "parent": "dino-probe-42",
+  "n_changed": 18,
+  "state_digest": "f291c0c4061d8ab076ea94fcc8b71ae68925b7deef7fee9dec4785fdd5e4d63c",
+  "model": "8e77c596e924b52a3b6839b7d899f7e84643cc2786a1fd4c226df248e9892a44",
+  "delta": "0bc8188565dfaeafbf5b968a6b148358d4a2b343d582c806ceca5a0e34b087f5",
+  "verified": true
+}

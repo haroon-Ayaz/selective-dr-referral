@@ -1,0 +1,52 @@
+20:17:00 Verified MMRDR.zip.006
+20:17:03 Verified MMRDR.zip.008
+20:17:03 Verified MMRDR.zip.003
+20:17:13 Verified MMRDR.zip.004
+20:17:18 Verified MMRDR.zip.002
+20:17:21 Verified MMRDR.zip.007
+20:17:25 Verified MMRDR.zip.001
+20:17:32 Verified MMRDR.zip.005
+20:17:34 Verified MMRDR.zip.009
+
+7-Zip [64] 16.02 : Copyright (c) 1999-2016 Igor Pavlov : 2016-05-21
+p7zip Version 16.02 (locale=C.UTF-8,Utf16=on,HugeFiles=on,64 bits,128 CPUs AMD EPYC 9354 32-Core Processor                 (A10F11),ASM,AES-NI)
+
+Scanning the drive for archives:
+1 file, 2097152000 bytes (2000 MiB)
+
+Extracting archive: /workspace/dr2/archives/mmrdr/MMRDR.zip.001
+--
+Path = /workspace/dr2/archives/mmrdr/MMRDR.zip.001
+Type = Split
+Physical Size = 2097152000
+Volumes = 9
+Total Physical Size = 18610317731
+----
+Path = MMRDR.zip
+Size = 18610317731
+--
+Path = MMRDR.zip
+Type = zip
+Physical Size = 18610317731
+64-bit = +
+
+
+No files to process
+Everything is Ok
+
+Files: 0
+Size:       0
+Compressed: 18610317731
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/dr-paper-2/dr2/__main__.py", line 203, in <module>
+    main()
+  File "/workspace/dr-paper-2/dr2/__main__.py", line 154, in main
+    fetch(root, a.name)
+  File "/workspace/dr-paper-2/dr2/fetch.py", line 212, in fetch
+    return mmr(root)
+           ^^^^^^^^^
+  File "/workspace/dr-paper-2/dr2/fetch.py", line 149, in mmr
+    raise ValueError("Missing FP.csv")
+ValueError: Missing FP.csv

@@ -1,0 +1,48 @@
+[
+  {
+    "policy": "raw",
+    "cutoff": -1.0,
+    "negative_only": false,
+    "T": 1.0
+  },
+  {
+    "policy": "temperature",
+    "cutoff": -1.0,
+    "negative_only": false,
+    "T": 2.2553835777499853
+  },
+  {
+    "policy": "R1",
+    "cutoff": 0.6475786520848338,
+    "negative_only": false,
+    "T": 2.2553835777499853
+  },
+  {
+    "policy": "R2",
+    "cutoff": 0.8319579411420097,
+    "negative_only": false,
+    "T": 2.2553835777499853
+  },
+  {
+    "policy": "empirical_negative",
+    "cutoff": 0.925,
+    "negative_only": true,
+    "T": 1.0
+  },
+  {
+    "policy": "CRC_all_ref",
+    "cutoff": 0.8969671547854352,
+    "negative_only": true,
+    "T": 1.0,
+    "cal_ref": 370
+  },
+  {
+    "policy": "LTT_retained",
+    "cutoff": 0.99,
+    "negative_only": true,
+    "T": 1.0,
+    "cal_ref": 316,
+    "cal_missed": 4,
+    "p_value": 0.00036927035088557493
+  }
+]

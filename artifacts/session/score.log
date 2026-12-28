@@ -1,0 +1,102 @@
+{'mmrdr__idrid': 0, 'mmrdr__aptos': 0, 'mmrdr__messidor': 0, 'idrid__aptos': 0, 'idrid__messidor': 0, 'aptos__messidor': 0}
+20:22:55 retfound-probe-42 mmrdr [('raw', 149, 643), ('temperature', 149, 643), ('R1', 84, 433), ('R2', None, None), ('empirical_negative', 24, 518), ('CRC_all_ref', 29, 523), ('LTT_retained', 6, 500)]
+20:22:55 forward 3 batches 83.4 images/s
+20:22:56 forward 11 batches 193.9 images/s
+20:22:57 retfound-probe-42 idrid [('raw', 40, 323), ('temperature', 40, 323), ('R1', 24, 215), ('R2', None, None), ('empirical_negative', 5, 288), ('CRC_all_ref', 6, 289), ('LTT_retained', 1, 284)]
+20:22:57 forward 3 batches 162.7 images/s
+20:22:57 forward 11 batches 280.6 images/s
+20:22:59 forward 50 batches 352.7 images/s
+20:23:01 forward 100 batches 363.9 images/s
+20:23:02 retfound-probe-42 messidor [('raw', 266, 457), ('temperature', 266, 457), ('R1', 151, 239), ('R2', None, None), ('empirical_negative', 55, 246), ('CRC_all_ref', 72, 263), ('LTT_retained', 20, 211)]
+20:23:02 forward 3 batches 197.2 images/s
+20:23:02 forward 11 batches 394.3 images/s
+20:23:03 forward 50 batches 571.9 images/s
+20:23:04 forward 100 batches 610.6 images/s
+20:23:06 forward 150 batches 619.0 images/s
+20:23:07 forward 200 batches 626.1 images/s
+20:23:08 retfound-probe-42 aptos [('raw', 93, 1487), ('temperature', 93, 1487), ('R1', 47, 985), ('R2', None, None), ('empirical_negative', 8, 1402), ('CRC_all_ref', 12, 1406), ('LTT_retained', 3, 1397)]
+20:23:12 e2-probe-42 mmrdr [('raw', 133, 643), ('temperature', 133, 643), ('R1', 54, 383), ('R2', 16, 203), ('empirical_negative', 44, 554), ('CRC_all_ref', 50, 560), ('LTT_retained', 16, 526)]
+20:23:12 forward 3 batches 79.1 images/s
+20:23:13 forward 11 batches 253.9 images/s
+20:23:13 e2-probe-42 idrid [('raw', 27, 323), ('temperature', 27, 323), ('R1', 14, 190), ('R2', 4, 83), ('empirical_negative', 9, 305), ('CRC_all_ref', 10, 306), ('LTT_retained', 1, 297)]
+20:23:13 forward 3 batches 167.8 images/s
+20:23:13 forward 11 batches 455.5 images/s
+20:23:14 forward 50 batches 909.3 images/s
+20:23:14 forward 100 batches 1088.9 images/s
+20:23:15 e2-probe-42 messidor [('raw', 188, 457), ('temperature', 188, 457), ('R1', 112, 278), ('R2', 42, 126), ('empirical_negative', 94, 363), ('CRC_all_ref', 103, 372), ('LTT_retained', 35, 304)]
+20:23:15 forward 3 batches 177.5 images/s
+20:23:15 forward 11 batches 411.5 images/s
+20:23:16 forward 50 batches 639.4 images/s
+20:23:17 forward 100 batches 698.2 images/s
+20:23:18 forward 150 batches 719.4 images/s
+20:23:19 forward 200 batches 724.3 images/s
+20:23:20 e2-probe-42 aptos [('raw', 114, 1487), ('temperature', 114, 1487), ('R1', 46, 832), ('R2', 9, 358), ('empirical_negative', 31, 1404), ('CRC_all_ref', 39, 1412), ('LTT_retained', 7, 1380)]
+20:23:27 dino-probe-42 mmrdr [('raw', 146, 643), ('temperature', 146, 643), ('R1', 76, 419), ('R2', None, None), ('empirical_negative', 17, 514), ('CRC_all_ref', 19, 516), ('LTT_retained', 1, 498)]
+20:23:27 forward 3 batches 84.8 images/s
+20:23:27 forward 11 batches 224.4 images/s
+20:23:28 dino-probe-42 idrid [('raw', 21, 323), ('temperature', 21, 323), ('R1', 6, 199), ('R2', None, None), ('empirical_negative', 0, 302), ('CRC_all_ref', 0, 302), ('LTT_retained', 0, 302)]
+20:23:28 forward 3 batches 173.1 images/s
+20:23:29 forward 11 batches 355.3 images/s
+20:23:30 forward 50 batches 551.4 images/s
+20:23:31 forward 100 batches 571.4 images/s
+20:23:31 dino-probe-42 messidor [('raw', 178, 457), ('temperature', 178, 457), ('R1', 93, 257), ('R2', None, None), ('empirical_negative', 19, 298), ('CRC_all_ref', 29, 308), ('LTT_retained', 1, 280)]
+20:23:32 forward 3 batches 156.7 images/s
+20:23:32 forward 11 batches 334.9 images/s
+20:23:33 forward 50 batches 508.3 images/s
+20:23:34 forward 100 batches 566.1 images/s
+20:23:36 forward 150 batches 574.4 images/s
+20:23:37 forward 200 batches 590.2 images/s
+20:23:38 dino-probe-42 aptos [('raw', 53, 1487), ('temperature', 53, 1487), ('R1', 21, 1103), ('R2', None, None), ('empirical_negative', 1, 1435), ('CRC_all_ref', 1, 1435), ('LTT_retained', 0, 1434)]
+20:23:43 effnet-probe-42 mmrdr [('raw', 163, 643), ('temperature', 163, 643), ('R1', 87, 419), ('R2', None, None), ('empirical_negative', 27, 507), ('CRC_all_ref', 35, 515), ('LTT_retained', 8, 488)]
+20:23:44 forward 3 batches 246.8 images/s
+20:23:44 effnet-probe-42 idrid [('raw', 42, 323), ('temperature', 42, 323), ('R1', 32, 255), ('R2', None, None), ('empirical_negative', 10, 291), ('CRC_all_ref', 13, 294), ('LTT_retained', 3, 284)]
+20:23:45 forward 3 batches 448.9 images/s
+20:23:45 forward 11 batches 790.8 images/s
+20:23:46 effnet-probe-42 messidor [('raw', 278, 457), ('temperature', 278, 457), ('R1', 180, 297), ('R2', None, None), ('empirical_negative', 55, 234), ('CRC_all_ref', 71, 250), ('LTT_retained', 11, 190)]
+20:23:47 forward 3 batches 454.3 images/s
+20:23:47 forward 11 batches 819.5 images/s
+20:23:49 forward 50 batches 1183.6 images/s
+20:23:49 effnet-probe-42 aptos [('raw', 68, 1487), ('temperature', 68, 1487), ('R1', 30, 1179), ('R2', None, None), ('empirical_negative', 8, 1427), ('CRC_all_ref', 8, 1427), ('LTT_retained', 4, 1423)]
+20:24:05 forward 3 batches 139.9 images/s
+20:24:07 forward 11 batches 226.7 images/s
+20:24:09 forward 3 batches 248.1 images/s
+20:24:11 forward 11 batches 336.2 images/s
+20:24:14 retfound-last-42 mmrdr [('raw', 204, 643), ('temperature', 204, 643), ('R1', 120, 410), ('R2', None, None), ('empirical_negative', 19, 458), ('CRC_all_ref', 28, 467), ('LTT_retained', 0, 439)]
+20:24:15 forward 3 batches 225.4 images/s
+20:24:16 retfound-last-42 idrid [('raw', 88, 323), ('temperature', 88, 323), ('R1', 55, 163), ('R2', None, None), ('empirical_negative', 8, 243), ('CRC_all_ref', 16, 251), ('LTT_retained', 0, 235)]
+20:24:17 forward 3 batches 251.3 images/s
+20:24:18 forward 11 batches 339.0 images/s
+20:24:21 retfound-last-42 messidor [('raw', 295, 457), ('temperature', 295, 457), ('R1', 188, 254), ('R2', None, None), ('empirical_negative', 23, 185), ('CRC_all_ref', 41, 203), ('LTT_retained', 0, 162)]
+20:24:22 forward 3 batches 249.7 images/s
+20:24:23 forward 11 batches 338.2 images/s
+20:24:29 forward 50 batches 395.4 images/s
+20:24:30 retfound-last-42 aptos [('raw', 255, 1487), ('temperature', 255, 1487), ('R1', 138, 890), ('R2', None, None), ('empirical_negative', 8, 1240), ('CRC_all_ref', 19, 1251), ('LTT_retained', 0, 1232)]
+20:24:37 forward 3 batches 229.3 images/s
+20:24:38 forward 11 batches 495.6 images/s
+20:24:39 forward 3 batches 309.1 images/s
+20:24:40 forward 11 batches 573.8 images/s
+20:24:42 dino-last-42 mmrdr [('raw', 136, 643), ('temperature', 136, 643), ('R1', 56, 406), ('R2', None, None), ('empirical_negative', 15, 522), ('CRC_all_ref', 25, 532), ('LTT_retained', 3, 510)]
+20:24:42 forward 3 batches 318.2 images/s
+20:24:43 dino-last-42 idrid [('raw', 25, 323), ('temperature', 25, 323), ('R1', 7, 208), ('R2', None, None), ('empirical_negative', 0, 298), ('CRC_all_ref', 0, 298), ('LTT_retained', 0, 298)]
+20:24:43 forward 3 batches 313.4 images/s
+20:24:44 forward 11 batches 577.3 images/s
+20:24:45 dino-last-42 messidor [('raw', 180, 457), ('temperature', 180, 457), ('R1', 72, 245), ('R2', None, None), ('empirical_negative', 18, 295), ('CRC_all_ref', 30, 307), ('LTT_retained', 1, 278)]
+20:24:46 forward 3 batches 315.9 images/s
+20:24:46 forward 11 batches 580.4 images/s
+20:24:49 forward 50 batches 810.1 images/s
+20:24:50 dino-last-42 aptos [('raw', 54, 1487), ('temperature', 54, 1487), ('R1', 15, 1070), ('R2', None, None), ('empirical_negative', 1, 1434), ('CRC_all_ref', 2, 1435), ('LTT_retained', 0, 1433)]
+20:24:55 forward 3 batches 264.8 images/s
+20:24:56 forward 11 batches 825.2 images/s
+20:24:56 forward 3 batches 467.0 images/s
+20:24:57 forward 11 batches 827.9 images/s
+20:24:58 effnet-last-42 mmrdr [('raw', 203, 643), ('temperature', 203, 643), ('R1', 143, 464), ('R2', None, None), ('empirical_negative', 0, 440), ('CRC_all_ref', 27, 467), ('LTT_retained', 0, 440)]
+20:24:58 forward 3 batches 471.9 images/s
+20:24:59 effnet-last-42 idrid [('raw', 99, 323), ('temperature', 99, 323), ('R1', 80, 260), ('R2', None, None), ('empirical_negative', 0, 224), ('CRC_all_ref', 12, 236), ('LTT_retained', 0, 224)]
+20:24:59 forward 3 batches 464.1 images/s
+20:25:00 forward 11 batches 808.7 images/s
+20:25:01 effnet-last-42 messidor [('raw', 298, 457), ('temperature', 298, 457), ('R1', 234, 345), ('R2', None, None), ('empirical_negative', 0, 159), ('CRC_all_ref', 35, 194), ('LTT_retained', 0, 159)]
+20:25:01 forward 3 batches 474.6 images/s
+20:25:02 forward 11 batches 847.3 images/s
+20:25:03 forward 50 batches 1218.6 images/s
+20:25:04 effnet-last-42 aptos [('raw', 301, 1487), ('temperature', 301, 1487), ('R1', 227, 1216), ('R2', None, None), ('empirical_negative', 0, 1186), ('CRC_all_ref', 44, 1230), ('LTT_retained', 0, 1186)]
+SCORE_DONE

@@ -1,0 +1,51 @@
+20:21:59 Training images cached on GPU 1.07 GiB
+20:22:00 train 1 6 239 estimated epoch seconds 39
+20:22:02 train 1 26 239 estimated epoch seconds 25
+20:22:08 train 1 100 239 estimated epoch seconds 22
+20:22:17 train 1 200 239 estimated epoch seconds 21
+20:22:21 {'stage': 'last', 'epoch': 1, 'loss': 0.7847002744674683}
+20:22:21 train 2 6 239 estimated epoch seconds 20
+20:22:23 train 2 26 239 estimated epoch seconds 21
+20:22:30 train 2 100 239 estimated epoch seconds 21
+20:22:38 train 2 200 239 estimated epoch seconds 21
+20:22:42 {'stage': 'last', 'epoch': 2, 'loss': 0.6660169363021851}
+20:22:43 train 3 6 239 estimated epoch seconds 18
+20:22:45 train 3 26 239 estimated epoch seconds 20
+20:22:51 train 3 100 239 estimated epoch seconds 21
+20:22:59 train 3 200 239 estimated epoch seconds 19
+20:23:03 {'stage': 'last', 'epoch': 3, 'loss': 0.6383594274520874}
+20:23:03 Ready /workspace/dr2/runs/retfound-last-42
+20:23:14 Training images cached on GPU 1.07 GiB
+20:23:15 train 1 6 239 estimated epoch seconds 20
+20:23:16 train 1 26 239 estimated epoch seconds 13
+20:23:20 train 1 100 239 estimated epoch seconds 12
+20:23:23 train 1 200 239 estimated epoch seconds 11
+20:23:25 {'stage': 'last', 'epoch': 1, 'loss': 0.7014179825782776}
+20:23:25 train 2 6 239 estimated epoch seconds 10
+20:23:26 train 2 26 239 estimated epoch seconds 11
+20:23:31 train 2 100 239 estimated epoch seconds 13
+20:23:37 train 2 200 239 estimated epoch seconds 14
+20:23:39 {'stage': 'last', 'epoch': 2, 'loss': 0.5914745330810547}
+20:23:39 train 3 6 239 estimated epoch seconds 11
+20:23:40 train 3 26 239 estimated epoch seconds 10
+20:23:43 train 3 100 239 estimated epoch seconds 10
+20:23:48 train 3 200 239 estimated epoch seconds 11
+20:23:50 {'stage': 'last', 'epoch': 3, 'loss': 0.5282303094863892}
+20:23:50 Ready /workspace/dr2/runs/dino-last-42
+20:23:59 Training images cached on GPU 1.07 GiB
+20:24:00 train 1 6 239 estimated epoch seconds 28
+20:24:00 train 1 26 239 estimated epoch seconds 8
+20:24:01 train 1 100 239 estimated epoch seconds 4
+20:24:02 train 1 200 239 estimated epoch seconds 3
+20:24:02 {'stage': 'last', 'epoch': 1, 'loss': 3.8622169494628906}
+20:24:02 train 2 6 239 estimated epoch seconds 3
+20:24:03 train 2 26 239 estimated epoch seconds 2
+20:24:03 train 2 100 239 estimated epoch seconds 2
+20:24:04 train 2 200 239 estimated epoch seconds 2
+20:24:05 {'stage': 'last', 'epoch': 2, 'loss': 2.408945083618164}
+20:24:05 train 3 6 239 estimated epoch seconds 3
+20:24:05 train 3 26 239 estimated epoch seconds 2
+20:24:06 train 3 100 239 estimated epoch seconds 3
+20:24:07 train 3 200 239 estimated epoch seconds 3
+20:24:08 {'stage': 'last', 'epoch': 3, 'loss': 2.1107094287872314}
+20:24:08 Ready /workspace/dr2/runs/effnet-last-42

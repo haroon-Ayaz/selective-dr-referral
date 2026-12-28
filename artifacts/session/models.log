@@ -1,0 +1,4 @@
+retfound torch.Size([2, 5])
+dino torch.Size([2, 5])
+effnet torch.Size([2, 5])
+e2 torch.Size([2, 5])
